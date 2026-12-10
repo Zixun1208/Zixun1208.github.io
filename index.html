@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zixun Wei</title>
+<meta name="description" content="Research on animal behaviour, virtual reality and models of decision-making.">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<main>
+  <section class="hero wrap" aria-labelledby="h1">
+    <p class="eyebrow">Neuroscience &middot; behaviour &middot; modelling</p>
+    <h1 id="h1">Zixun Wei</h1>
+    <!-- TODO: one or two sentences about you: position, lab, what you study. -->
+    <p class="lede">I study how animals decide where to go and when to move on, using virtual reality for flies and computational models of navigation.</p>
+    <div class="links">
+      <!-- TODO: uncomment when you have the links. -->
+      <a href="https://github.com/Zixun1208">GitHub</a>
+      <!-- <a href="https://scholar.google.com/citations?user=...">Google Scholar</a> -->
+      <!-- <a href="cv.pdf">CV (PDF)</a> -->
+      <a href="mailto:zixun2000@gmail.com">zixun2000@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-proj">
+    <h2 id="h-proj">Projects</h2>
+    <div class="cards">
+      <a class="card" href="fly-vr/">
+        <video class="thumb" data-loop autoplay muted loop playsinline preload="metadata" poster="media/fly-vr-thumb.jpg" aria-hidden="true">
+          <source src="media/fly-vr-thumb.mp4" type="video/mp4">
+        </video>
+        <div class="body">
+          <h3>Fruit flies foraging in virtual reality</h3>
+          <p>A fly on a floating ball walks a closed-loop virtual corridor and gets an optogenetic sugar reward in virtual patches.</p>
+        </div>
+      </a>
+      <a class="card" href="learned-prior-policy-page/">
+        <img class="thumb" src="media/learned-prior-thumb.jpg" alt="" loading="lazy">
+        <div class="body">
+          <h3>A learned prior policy for inverse RL of animal behaviour</h3>
+          <p>Adding animals' movement habits to IRL models improves prediction of held-out behaviour, with an interactive replay of mice in a labyrinth.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 Zixun Wei</span><span class="mono">zixun1208.github.io</span></div></footer>
+<script src="videos.js"></script>
+</body>
+</html>
